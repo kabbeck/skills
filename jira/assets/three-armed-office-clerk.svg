@@ -1,0 +1,257 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title description" stroke-linecap="round" stroke-linejoin="round">
+  <title id="title">The three-armed office clerk</title>
+  <desc id="description">A little retro robot proudly juggles three paperwork tasks while its coffee spills and a rubber duck watches from a blank monitor. Every paper, note, and screen is blank.</desc>
+  <style>
+    svg {
+      color: #382d36;
+      --fg: #382d36;
+      --muted: #826c72;
+      --surface: #fff4df;
+      --accent: #b15d55;
+      --warning: #f2bf69;
+      --wood: #b97959;
+      --c2: #78bdb5;
+      --c3: #98ae90;
+      --c4: #ee8c88;
+      --c5: #b9a2d0;
+      --c6: #f4af90;
+    }
+  </style>
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="var(--c2,currentColor)" stop-opacity=".28"/>
+      <stop offset="1" stop-color="var(--c2,currentColor)" stop-opacity=".8"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2=".2" y2="1">
+      <stop stop-color="var(--warning,currentColor)" stop-opacity=".35"/>
+      <stop offset="1" stop-color="var(--warning,currentColor)" stop-opacity=".78"/>
+    </linearGradient>
+    <linearGradient id="cabinet" x1="0" y1="0" x2="1" y2=".75">
+      <stop stop-color="var(--c3,currentColor)" stop-opacity=".32"/>
+      <stop offset="1" stop-color="var(--c3,currentColor)" stop-opacity=".67"/>
+    </linearGradient>
+    <radialGradient id="cork">
+      <stop stop-color="var(--warning,currentColor)" stop-opacity=".22"/>
+      <stop offset="1" stop-color="var(--warning,currentColor)" stop-opacity=".47"/>
+    </radialGradient>
+    <pattern id="cork-specks" width="31" height="27" patternUnits="userSpaceOnUse">
+      <g fill="var(--fg,currentColor)" opacity=".16">
+        <circle cx="4" cy="5" r=".8"/><circle cx="20" cy="9" r="1"/>
+        <circle cx="12" cy="20" r=".7"/><path d="M25 21l3 1-2 1zM9 10l2 1-2 1z"/>
+      </g>
+    </pattern>
+  </defs>
+
+  <!-- Ground and the hanging corkboard -->
+  <g fill="var(--fg,currentColor)" opacity=".09">
+    <ellipse cx="176" cy="480" rx="145" ry="15"/>
+    <ellipse cx="593" cy="496" rx="312" ry="19"/>
+  </g>
+  <path d="M705 83l76-52 83 52" fill="none" stroke="var(--muted,currentColor)" stroke-width="2.5"/>
+  <circle cx="781" cy="31" r="4.5" fill="var(--accent,currentColor)"/>
+  <rect x="658" y="77" width="253" height="242" rx="17" fill="var(--fg,currentColor)" opacity=".12" transform="rotate(2 658 77)"/>
+  <g transform="rotate(2 782 190)">
+    <rect x="647" y="69" width="257" height="240" rx="15" fill="var(--surface,currentColor)" stroke="var(--fg,currentColor)" stroke-width="3"/>
+    <rect x="647" y="69" width="257" height="240" rx="15" fill="url(#wood)"/>
+    <rect x="658" y="80" width="235" height="218" rx="7" fill="url(#cork)" stroke="var(--fg,currentColor)" stroke-opacity=".38" stroke-width="1.5"/>
+    <rect x="659" y="81" width="233" height="216" rx="6" fill="url(#cork-specks)"/>
+    <g stroke="var(--fg,currentColor)" stroke-opacity=".36" stroke-width="1.5">
+      <rect x="681" y="94" width="41" height="33" rx="3" fill="var(--c4,currentColor)" transform="rotate(-10 701 110)"/>
+      <rect x="756" y="99" width="55" height="45" rx="3" fill="var(--c5,currentColor)" transform="rotate(8 783 121)"/>
+      <rect x="827" y="102" width="46" height="58" rx="3" fill="var(--c2,currentColor)" transform="rotate(-6 850 131)"/>
+      <rect x="678" y="171" width="43" height="50" rx="3" fill="var(--c3,currentColor)" transform="rotate(7 699 196)"/>
+      <rect x="735" y="166" width="51" height="34" rx="3" fill="var(--c6,currentColor)" transform="rotate(-8 760 183)"/>
+      <rect x="810" y="188" width="60" height="55" rx="3" fill="var(--c4,currentColor)" transform="rotate(8 840 215)"/>
+      <rect x="695" y="238" width="51" height="42" rx="3" fill="var(--warning,currentColor)" transform="rotate(-8 720 259)"/>
+      <rect x="760" y="247" width="39" height="37" rx="3" fill="var(--c5,currentColor)" transform="rotate(9 779 265)"/>
+    </g>
+    <g fill="var(--fg,currentColor)" opacity=".65">
+      <circle cx="703" cy="99" r="2.5"/><circle cx="784" cy="103" r="2.5"/>
+      <circle cx="848" cy="107" r="2.5"/><circle cx="700" cy="176" r="2.5"/>
+      <circle cx="759" cy="171" r="2.5"/><circle cx="842" cy="194" r="2.5"/>
+      <circle cx="721" cy="243" r="2.5"/><circle cx="779" cy="251" r="2.5"/>
+    </g>
+  </g>
+
+  <!-- Tall filing cabinet, pulled-out drawer, and overflowing folders -->
+  <g stroke="var(--fg,currentColor)" stroke-width="3">
+    <path d="M61 132l34-29h158l39 25v328l-32 19H61z" fill="var(--surface,currentColor)"/>
+    <path d="M61 132l34-29h158l39 25-32 17H61z" fill="url(#cabinet)"/>
+    <path d="M260 145l32-17v328l-32 19z" fill="var(--c3,currentColor)" fill-opacity=".72"/>
+    <path d="M61 134h199v341H68q-7 0-7-8z" fill="url(#cabinet)"/>
+    <rect x="73" y="148" width="174" height="79" rx="5" fill="var(--fg,currentColor)" fill-opacity=".76"/>
+    <g fill="var(--surface,currentColor)">
+      <rect x="73" y="245" width="174" height="62" rx="5"/>
+      <rect x="73" y="315" width="174" height="62" rx="5"/>
+      <rect x="73" y="385" width="174" height="67" rx="5"/>
+    </g>
+    <g fill="url(#cabinet)" stroke="none">
+      <rect x="75" y="247" width="170" height="58" rx="4"/>
+      <rect x="75" y="317" width="170" height="58" rx="4"/>
+      <rect x="75" y="387" width="170" height="63" rx="4"/>
+    </g>
+    <g fill="none" stroke-width="3.5">
+      <path d="M140 272v7h40v-7M140 342v7h40v-7M140 414v7h40v-7"/>
+      <path d="M81 299h156m-156 70h156m-156 75h156" opacity=".18" stroke-width="1.5"/>
+    </g>
+    <path d="M80 185h160l49 30H119z" fill="var(--c3,currentColor)" fill-opacity=".76"/>
+    <g stroke-width="2">
+      <path d="M96 191l-1-37h25l6 7 37-1 6 36z" fill="var(--warning,currentColor)"/>
+      <path d="M132 194l-3-49 57-5 5 53z" fill="var(--surface,currentColor)"/>
+      <path d="M160 199l8-40 20 4 5 8 40 4-5 31z" fill="var(--c4,currentColor)"/>
+      <path d="M192 202l-2-44 51-6 10 54z" fill="var(--c5,currentColor)"/>
+      <path d="M229 208l3-40 45 4 1 43z" fill="var(--warning,currentColor)"/>
+      <path d="M250 214q9-22 8-53l38 3q2 28-9 54z" fill="var(--surface,currentColor)"/>
+      <path d="M112 206l-6-35 45 6 10 35z" fill="var(--c2,currentColor)"/>
+    </g>
+    <path d="M119 215h170v35H119z" fill="var(--surface,currentColor)"/>
+    <path d="M119 215h170v35H119z" fill="url(#cabinet)" stroke="none"/>
+    <path d="M80 185l39 30v35l-39-29z" fill="var(--c3,currentColor)"/>
+    <path d="M188 229v6h31v-6" fill="none"/>
+    <g stroke-width="2">
+      <path d="M98 122l78-5 39-2-69-6z" fill="var(--c5,currentColor)"/>
+      <path d="M94 118l55-26 60 17-44 13z" fill="var(--surface,currentColor)"/>
+      <path d="M112 105q-7-14-20-19l59-17q11 6 22 17z" fill="var(--c4,currentColor)"/>
+      <path d="M167 112l54-17 28 13-48 12z" fill="var(--warning,currentColor)"/>
+    </g>
+  </g>
+
+  <!-- Three articulated arms, with their tool ends painted in front -->
+  <g fill="none">
+    <path d="M440 306l-56-24-50-67-49-33" stroke="var(--fg,currentColor)" stroke-width="24"/>
+    <path d="M440 306l-56-24-50-67-49-33" stroke="var(--c2,currentColor)" stroke-width="17"/>
+    <path d="M437 299l-50-21-46-64-45-31" stroke="var(--surface,currentColor)" stroke-opacity=".65" stroke-width="3"/>
+    <path d="M572 278l42-46 10-81 70-12" stroke="var(--fg,currentColor)" stroke-width="24"/>
+    <path d="M572 278l42-46 10-81 70-12" stroke="var(--c2,currentColor)" stroke-width="17"/>
+    <path d="M615 216l15-60 61-11" stroke="var(--surface,currentColor)" stroke-opacity=".65" stroke-width="3"/>
+    <path d="M585 326l71 8 44-56 53-37 52-13" stroke="var(--fg,currentColor)" stroke-width="23"/>
+    <path d="M585 326l71 8 44-56 53-37 52-13" stroke="var(--c2,currentColor)" stroke-width="16"/>
+    <path d="M598 321l55 7 43-55 54-37 51-13" stroke="var(--surface,currentColor)" stroke-opacity=".65" stroke-width="3"/>
+  </g>
+  <g fill="var(--warning,currentColor)" stroke="var(--fg,currentColor)" stroke-width="3">
+    <circle cx="384" cy="282" r="14"/><circle cx="334" cy="215" r="11"/>
+    <circle cx="614" cy="232" r="12"/><circle cx="624" cy="151" r="13"/>
+    <circle cx="656" cy="334" r="13"/><circle cx="700" cy="278" r="11"/>
+  </g>
+  <g fill="var(--fg,currentColor)" opacity=".65">
+    <circle cx="384" cy="282" r="4"/><circle cx="334" cy="215" r="3"/>
+    <circle cx="614" cy="232" r="3"/><circle cx="624" cy="151" r="4"/>
+    <circle cx="656" cy="334" r="4"/><circle cx="700" cy="278" r="3"/>
+  </g>
+
+  <!-- The blank ticket, the freshly pinned note, and the reply -->
+  <g stroke="var(--fg,currentColor)">
+    <path d="M256 178q11-2 17-17l35 9q-5 14-17 18l-7 15-35-10z" fill="var(--surface,currentColor)" stroke-width="2"/>
+    <path d="M287 180l-1-8 9-5m-8 13-5 6-10-2" fill="none" stroke-width="4"/>
+    <path d="M287 180l-1-8 9-5m-8 13-5 6-10-2" fill="none" stroke="var(--c2,currentColor)" stroke-width="2"/>
+    <path d="M693 127l42-8 8 39-42 8z" fill="var(--warning,currentColor)" stroke-width="1.8"/>
+    <circle cx="716" cy="128" r="4.5" fill="var(--c4,currentColor)" stroke-width="1.5"/>
+    <path d="M686 140l15-14 12 1m-27 13 14 3 12-10" fill="none" stroke-width="4"/>
+    <path d="M686 140l15-14 12 1m-27 13 14 3 12-10" fill="none" stroke="var(--c2,currentColor)" stroke-width="2"/>
+    <path d="M807 215l32-10 10 28-31 10z" fill="var(--c5,currentColor)" stroke-width="1.8"/>
+    <path d="M799 228l9-10 10 1m-19 9 10 6 11-2" fill="none" stroke-width="4"/>
+    <path d="M799 228l9-10 10 1m-19 9 10 6 11-2" fill="none" stroke="var(--c2,currentColor)" stroke-width="2"/>
+  </g>
+
+  <!-- Robot body and lopsided face -->
+  <g stroke="var(--fg,currentColor)" stroke-width="3">
+    <path d="M440 332q4-36 35-41l86-2q35 4 39 40l7 63H431z" fill="var(--surface,currentColor)"/>
+    <path d="M440 332q4-36 35-41l86-2q35 4 39 40l7 63H431z" fill="url(#metal)"/>
+    <path d="M451 341q4-24 19-28" fill="none" stroke="var(--surface,currentColor)" stroke-width="3" opacity=".7"/>
+    <rect x="481" y="318" width="77" height="45" rx="13" fill="var(--surface,currentColor)"/>
+    <circle cx="501" cy="340" r="6.5" fill="var(--warning,currentColor)" stroke-width="2"/>
+    <circle cx="520" cy="340" r="6.5" fill="var(--c4,currentColor)" stroke-width="2"/>
+    <circle cx="539" cy="340" r="6.5" fill="var(--c5,currentColor)" stroke-width="2"/>
+    <path d="M493 276h50v24q-25 16-50 0z" fill="var(--c2,currentColor)"/>
+    <path d="M493 289q24 13 50 0" fill="none" stroke-width="2"/>
+  </g>
+  <g transform="rotate(-7 511 220)" stroke="var(--fg,currentColor)" stroke-width="3.5">
+    <path d="M512 155q-4-25-24-38-11-8-7-18 4-9 13-3l11 10" fill="none" stroke-width="5"/>
+    <path d="M489 99q4-9 12-3l11 9q5 5 0 10-4 4-9 0l-10-8q-5-4-4-8z" fill="var(--c4,currentColor)" stroke-width="2.5"/>
+    <rect x="420" y="195" width="30" height="50" rx="12" fill="var(--warning,currentColor)"/>
+    <rect x="573" y="195" width="29" height="50" rx="12" fill="var(--warning,currentColor)"/>
+    <rect x="431" y="151" width="159" height="132" rx="39" fill="var(--surface,currentColor)"/>
+    <rect x="431" y="151" width="159" height="132" rx="39" fill="url(#metal)" stroke="none"/>
+    <path d="M444 186q4-17 23-22l48-2" fill="none" stroke="var(--surface,currentColor)" stroke-width="4" opacity=".7"/>
+    <path d="M447 255q7 15 27 17h79q19-2 24-17" fill="none" stroke-width="1.5" opacity=".33"/>
+    <rect x="447" y="180" width="127" height="75" rx="26" fill="var(--surface,currentColor)" stroke-width="2.5"/>
+    <path d="M448 224q0 26 26 26h72q25 0 27-21" fill="none" stroke="var(--c2,currentColor)" stroke-opacity=".4" stroke-width="5"/>
+    <circle cx="478" cy="210" r="17" fill="var(--surface,currentColor)" stroke-width="2.2"/>
+    <circle cx="535" cy="205" r="23" fill="var(--surface,currentColor)" stroke-width="2.2"/>
+    <g fill="var(--fg,currentColor)" stroke="none">
+      <circle cx="483" cy="206" r="6.5"/><circle cx="543" cy="200" r="9"/>
+    </g>
+    <g fill="var(--surface,currentColor)" stroke="none">
+      <circle cx="485" cy="204" r="2"/><circle cx="546" cy="197" r="2.7"/>
+    </g>
+    <path d="M466 185l18 6m39-10 19-5" fill="none" stroke-width="3.4"/>
+    <path d="M498 233q12 4 24-3-2 14-13 14-8 0-11-11z" fill="var(--fg,currentColor)" stroke-width="2"/>
+    <path d="M514 237q6-5 10 0 4 7-5 10-5 1-6-3z" fill="var(--c4,currentColor)" stroke-width="1.3"/>
+    <circle cx="464" cy="231" r="5" fill="var(--c4,currentColor)" fill-opacity=".55" stroke="none"/>
+    <circle cx="554" cy="231" r="5" fill="var(--c4,currentColor)" fill-opacity=".55" stroke="none"/>
+  </g>
+
+  <!-- Desk and its contents -->
+  <g stroke="var(--fg,currentColor)" stroke-width="3">
+    <path d="M353 429h34l-8 57q-2 6-10 6h-12zM819 429h36l2 63h-14q-7 0-9-6z" fill="var(--wood,var(--warning,currentColor))" fill-opacity=".66"/>
+    <path d="M328 410h548v27q0 7-8 7H336q-8 0-8-8z" fill="var(--surface,currentColor)"/>
+    <path d="M328 410h548v27q0 7-8 7H336q-8 0-8-8z" fill="url(#wood)" stroke="none"/>
+    <path d="M328 410l37-42h465l46 42q3 5-6 6H336q-10 0-8-6z" fill="var(--surface,currentColor)"/>
+    <path d="M328 410l37-42h465l46 42q3 5-6 6H336q-10 0-8-6z" fill="url(#wood)" stroke="none"/>
+    <path d="M345 432h510" fill="none" stroke-opacity=".21" stroke-width="1.7"/>
+    <path d="M377 378h145m-110 8h29m344-10h31" fill="none" stroke-opacity=".19" stroke-width="1.7"/>
+  </g>
+
+  <!-- Blank monitor and its tiny, judgmental spectator -->
+  <g stroke="var(--fg,currentColor)" stroke-width="2.7">
+    <ellipse cx="791" cy="390" rx="58" ry="8" fill="var(--fg,currentColor)" opacity=".13" stroke="none"/>
+    <path d="M767 347h30l-3 32 19 6v5h-62v-5l18-6z" fill="var(--c2,currentColor)"/>
+    <path d="M742 290h86q11 0 13 11l4 50q0 9-10 9h-94z" fill="var(--c2,currentColor)"/>
+    <rect x="712" y="284" width="122" height="75" rx="13" fill="var(--surface,currentColor)"/>
+    <rect x="712" y="284" width="122" height="75" rx="13" fill="url(#metal)" stroke="none"/>
+    <rect x="723" y="294" width="99" height="53" rx="7" fill="var(--c3,currentColor)" fill-opacity=".76" stroke-width="2"/>
+    <path d="M735 352h11m6 0h8" fill="none" stroke-opacity=".6" stroke-width="1.4"/>
+    <g transform="translate(801 268)">
+      <path d="M-19 7q-2-7 5-9-5-9 1-15 6-7 15-2 6 4 4 12 9 4 16-2 1 14-9 19-12 6-25 3-6-1-7-6z" fill="var(--warning,currentColor)" stroke-width="2"/>
+      <path d="M-18-8l-10 3 10 4 5-4z" fill="var(--c4,currentColor)" stroke-width="1.5"/>
+      <circle cx="-9" cy="-11" r="2" fill="var(--fg,currentColor)" stroke="none"/>
+      <path d="M-3 5q8 4 15-2" fill="none" stroke-width="1.3" opacity=".58"/>
+    </g>
+  </g>
+
+  <!-- The tipping mug, coffee, and desk clutter -->
+  <g stroke="var(--fg,currentColor)" stroke-width="1.8">
+    <path d="M378 392l46-8 37 10-10 12-55 1z" fill="var(--c5,currentColor)"/>
+    <path d="M383 387l49-10 31 11-12 13-55 1z" fill="var(--surface,currentColor)"/>
+    <path d="M463 386l43-10 31 13-49 12z" fill="var(--c4,currentColor)"/>
+    <path d="M675 395l45-12 29 6-41 15z" fill="var(--c5,currentColor)"/>
+    <path d="M691 386l34-8 27 6-40 10z" fill="var(--surface,currentColor)"/>
+  </g>
+  <path d="M585 391q6-7 29-8 12-1 21-7 10-6 21 0 4 2-1 6-5 3 5 4 18 2 11 8-9 7-40 4-17-1-28 1-20 1-18-8z" fill="var(--warning,currentColor)" fill-opacity=".76" stroke="var(--fg,currentColor)" stroke-opacity=".55" stroke-width="1.8"/>
+  <path d="M616 386q10-2 18-6m-36 15 11-1" fill="none" stroke="var(--surface,currentColor)" stroke-opacity=".7" stroke-width="2"/>
+  <g transform="rotate(61 574 367)" stroke="var(--fg,currentColor)" stroke-width="2.4">
+    <path d="M560 349q-20-6-21 7-1 12 20 13l1-6q-14-1-14-7 0-6 14-1z" fill="var(--c4,currentColor)"/>
+    <path d="M558 347h34l-3 31q-15 10-28 0z" fill="var(--c4,currentColor)"/>
+    <ellipse cx="575" cy="347" rx="17" ry="6" fill="var(--surface,currentColor)"/>
+    <ellipse cx="575" cy="349" rx="12" ry="2.6" fill="var(--warning,currentColor)" stroke="none"/>
+    <path d="M565 356l2 16" stroke="var(--surface,currentColor)" stroke-opacity=".65" stroke-width="2.5"/>
+  </g>
+  <g fill="var(--warning,currentColor)">
+    <path d="M610 343q-6-6 0-9 4-2 6 6-1 5-6 3z"/>
+    <path d="M626 356q2-9 7-9 5 2 1 7-4 5-8 2z"/>
+    <ellipse cx="677" cy="395" rx="3.5" ry="1.7"/>
+  </g>
+  <path d="M552 341q-8-5-9-11m2 32q-10 0-12-5" fill="none" stroke="var(--muted,currentColor)" stroke-width="1.8" opacity=".75"/>
+
+  <!-- Fluttering blank sheets -->
+  <g fill="none" stroke="var(--muted,currentColor)" stroke-width="1.7" opacity=".65">
+    <path d="M305 113q10-6 15-5m-18 14 9-2M383 92q10 3 13 11m-20-5 7 5M301 313q10-6 15-3m-20 10 11-2M872 340q9-1 14-7m-10 15 10-3"/>
+  </g>
+  <g stroke="var(--fg,currentColor)" stroke-width="2">
+    <path d="M322 103q20 4 40-3l9 23q-19 13-38 4z" fill="var(--c5,currentColor)"/>
+    <path d="M401 99q9-14 25-18l15 18q-15 4-26 18z" fill="var(--surface,currentColor)"/>
+    <path d="M314 318q20-10 32-1l-5 27q-17-10-35-5z" fill="var(--warning,currentColor)"/>
+    <path d="M868 319q13 6 23-3l12 18q-14 9-28 4z" fill="var(--c4,currentColor)"/>
+    <path d="M272 481q27-7 49 1l16 16q-32-3-55 3z" fill="var(--surface,currentColor)"/>
+  </g>
+</svg>
